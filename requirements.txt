@@ -1,0 +1,18 @@
+# Web Framework
+Flask==3.0.0
+Flask-SQLAlchemy==3.1.1
+
+# Database
+SQLAlchemy==2.0.23
+
+# Password Hashing
+bcrypt==4.1.1
+
+# HTTP Requests (for WeChat API)
+requests==2.31.0
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# CORS Support
+flask-cors==4.0.0

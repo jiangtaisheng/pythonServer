@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(openspec list:*)",
+      "Bash(mkdir:*)",
+      "Bash(openspec validate:*)",
+      "Bash(openspec show:*)",
+      "Bash(pip3 install:*)",
+      "Bash(brew install:*)",
+      "Bash(ssh:*)",
+      "Bash(sshpass -p 'Jiang19910129' ssh -o ConnectTimeout=10 -o StrictHostKeyChecking=no root@114.55.225.210 \"echo ''SSH连接成功'' && cat /etc/os-release | head -5 && python3 --version 2>/dev/null || echo ''Python3未安装''\")",
+      "Bash(sshpass -p 'Jiang19910129' ssh -o StrictHostKeyChecking=no root@114.55.225.210 \"yum install -y python39 python39-pip nginx git && python3.9 --version && pip3.9 --version\")",
+      "Bash(sshpass -p 'Jiang19910129' ssh -o StrictHostKeyChecking=no root@114.55.225.210 \"yum search python3 | grep -E ''python3[0-9]'' | head -10 && echo ''---'' && yum search nginx\")",
+      "Bash(sshpass -p 'Jiang19910129' ssh -o StrictHostKeyChecking=no root@114.55.225.210 \"yum install -y python38 python38-pip && alternatives --set python3 /usr/bin/python3.8 2>/dev/null; python3.8 --version && pip3.8 --version\")",
+      "Bash(sshpass -p 'Jiang19910129' ssh -o StrictHostKeyChecking=no root@114.55.225.210 \"yum install -y nginx && nginx -v\")",
+      "Bash(sshpass -p 'Jiang19910129' ssh -o StrictHostKeyChecking=no root@114.55.225.210 \"yum install -y tengine && tengine -v\")",
+      "Bash(sshpass -p 'Jiang19910129' ssh -o StrictHostKeyChecking=no root@114.55.225.210 \"yum install -y tengine && tengine -v || nginx -v\")",
+      "Bash(sshpass -p 'Jiang19910129' ssh -o StrictHostKeyChecking=no root@114.55.225.210 \"mkdir -p /var/www/pythonserver && ls -la /var/www/\")",
+      "Bash(sshpass -p 'Jiang19910129' scp:*)",
+      "Bash(sshpass -p 'Jiang19910129' ssh -o StrictHostKeyChecking=no root@114.55.225.210 \"ls -la /var/www/pythonserver/\")",
+      "Bash(sshpass:*)",
+      "Bash(curl:*)",
+      "SlashCommand(/openspec:apply add-watermark-removal-api)",
+      "Bash(docker build:*)",
+      "Bash(python3:*)",
+      "Bash(cat:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
